@@ -1,0 +1,1174 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../../lr2/practice/">
+      
+      
+        <link rel="next" href="../practice/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Отчёт - Веб-программирование. Мурашов Никита. K3341</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#no3-drf" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Мурашов Никита. K3341" class="md-header__button md-logo" aria-label="Веб-программирование. Мурашов Никита. K3341" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Мурашов Никита. K3341
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Отчёт
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Мурашов Никита. K3341" class="md-nav__button md-logo" aria-label="Веб-программирование. Мурашов Никита. K3341" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Веб-программирование. Мурашов Никита. K3341
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР1
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr1/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/practice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практики 2.1–2.3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР3
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Модель данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Модель данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Основные ограничения целостности (на уровне БД)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-rest-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Эндпоинты REST API
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Эндпоинты REST API">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аутентификация и профиль (Djoser)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Основные ресурсы, вложенные GET и бизнес-операции
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аналитические выборки (5 запросов варианта 2) и месячный отчёт
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#openapi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Автодокументация OpenAPI
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Ключевые архитектурные решения
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../practice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 3.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР4
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР4
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr4/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Модель данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Модель данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Основные ограничения целостности (на уровне БД)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-rest-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Эндпоинты REST API
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Эндпоинты REST API">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аутентификация и профиль (Djoser)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Основные ресурсы, вложенные GET и бизнес-операции
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аналитические выборки (5 запросов варианта 2) и месячный отчёт
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#openapi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Автодокументация OpenAPI
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Ключевые архитектурные решения
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="no3-drf">Лабораторная работа №3. Серверная часть ИС «Библиотека» (DRF)</h1>
+<p><strong>Вариант 2 — Библиотека.</strong> Реализация REST API средствами Django, Django REST Framework, Djoser и PostgreSQL.</p>
+<hr />
+<h2 id="1">1. Модель данных</h2>
+<p>Схема базы данных спроектирована с разделением учётной записи пользователя веб-системы (<code>User</code>) и читательского билета (<code>ReaderCard</code>), а также с хранением истории регистраций (<code>LibraryMembership</code>), закреплений за читальным залом (<code>HallAssignment</code>) и движений книжного фонда (<code>StockMovement</code>). Это позволяет строить точный месячный отчёт на прошлые даты без потери истории.</p>
+<pre class="mermaid"><code>erDiagram
+    User ||--o| ReaderCard : "1:1 (читательский билет)"
+    ReaderCard ||--o{ LibraryMembership : "периоды регистрации"
+    LibraryMembership ||--o{ HallAssignment : "закрепления за залом"
+    ReadingHall ||--o{ HallAssignment : "читатели зала"
+    Book ||--o{ BookCopy : "физические экземпляры"
+    BookCopy ||--o{ StockMovement : "движения фонда"
+    ReadingHall ||--o{ StockMovement : "from_hall / to_hall"
+    BookCopy ||--o{ BookLoan : "выдачи экземпляра"
+    ReaderCard ||--o{ BookLoan : "выдачи читателю"
+    ReadingHall ||--o{ BookLoan : "зал выдачи"</code></pre>
+<h3 id="_1">Основные ограничения целостности (на уровне БД)</h3>
+<ul>
+<li><code>ReadingHall</code>: уникальный <code>number</code>, <code>capacity &gt; 0</code> (<code>CheckConstraint</code>).</li>
+<li><code>Book</code>: уникальный <code>cipher</code> (можно менять при переклассификации без поломки связей по <code>id</code>).</li>
+<li><code>ReaderCard</code>: связь <code>OneToOneField</code> с <code>User</code>, уникальные <code>ticket_number</code> и <code>passport_number</code>.</li>
+<li><code>LibraryMembership</code>: частичный <code>UniqueConstraint(fields=["reader"], condition=Q(closed_at__isnull=True))</code> — не более одной действующей регистрации на читателя.</li>
+<li><code>HallAssignment</code>: частичный <code>UniqueConstraint(fields=["membership"], condition=Q(ended_at__isnull=True))</code> — в рамках активной регистрации всегда один зал.</li>
+<li><code>StockMovement</code>: <code>CheckConstraint</code> запрещает одновременно пустые <code>from_hall</code> и <code>to_hall</code>, а также перевод в тот же самый зал (<code>from_hall != to_hall</code>).</li>
+<li><code>BookLoan</code>: частичный <code>UniqueConstraint(fields=["copy"], condition=Q(closed_at__isnull=True))</code> — не более одной открытой выдачи на экземпляр.</li>
+</ul>
+<hr />
+<h2 id="2-rest-api">2. Эндпоинты REST API</h2>
+<h3 id="djoser">Аутентификация и профиль (Djoser)</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>POST</code></td>
+<td><code>/auth/users/</code></td>
+<td>Регистрация нового пользователя</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/auth/token/login/</code></td>
+<td>Получение токена (<code>Authorization: Token &lt;key&gt;</code>)</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/auth/token/logout/</code></td>
+<td>Удаление токена (выход)</td>
+</tr>
+<tr>
+<td><code>GET / PATCH</code></td>
+<td><code>/auth/users/me/</code></td>
+<td>Просмотр и редактирование профиля текущего пользователя (включая привязанный билет)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="get-">Основные ресурсы, вложенные GET и бизнес-операции</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GET / POST / PATCH / DELETE</code></td>
+<td><code>/api/halls/</code>, <code>/api/halls/{id}/</code></td>
+<td>CRUD читальных залов</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/halls/{id}/readers/</code></td>
+<td><strong>Вложенный GET (1:N):</strong> зал и список текущих закреплённых читателей</td>
+</tr>
+<tr>
+<td><code>GET / POST / PATCH / DELETE</code></td>
+<td><code>/api/books/</code>, <code>/api/books/{id}/</code></td>
+<td>CRUD изданий (поиск, фильтрация по разделу/году)</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/books/{id}/halls/</code></td>
+<td><strong>Вложенный GET (M:N):</strong> книга, залы с её экземплярами и количество</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/copies/</code></td>
+<td>Список физических экземпляров с текущим залом и статусом (<code>in_hall</code> / <code>on_loan</code> / <code>written_off</code>)</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/copies/receive/</code></td>
+<td>Приём нового экземпляра книги в зал</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/copies/{id}/transfer/</code></td>
+<td>Перевод экземпляра между залами</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/copies/{id}/write-off/</code></td>
+<td>Списание экземпляра из фонда</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/movements/</code></td>
+<td>Журнал движений фонда</td>
+</tr>
+<tr>
+<td><code>GET / PATCH</code></td>
+<td><code>/api/readers/</code>, <code>/api/readers/{id}/</code></td>
+<td>Реестр читательских билетов и их истории</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/readers/enroll/</code></td>
+<td>Запись нового читателя (пользователь + билет + регистрация + зал)</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/readers/{id}/renew/</code></td>
+<td>Перерегистрация читателя (обновление даты и при необходимости номера билета)</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/readers/{id}/transfer-hall/</code></td>
+<td>Перевод читателя в другой читальный зал</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/readers/{id}/exclude/</code></td>
+<td>Исключение читателя (закрытие закрепления и регистрации)</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/readers/exclude-overdue/</code></td>
+<td>Исключение читателей, записанных &gt; 1 года назад без перерегистрации</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/loans/</code></td>
+<td>Журнал выдач (библиотекарь видит все, читатель — только свои)</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/loans/issue/</code></td>
+<td>Выдача доступного экземпляра читателю из фонда его зала</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/loans/{id}/return/</code></td>
+<td>Оформление возврата (<code>RETURNED</code>)</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/loans/{id}/mark-lost/</code></td>
+<td>Фиксация утраты (<code>LOST</code>) и автоматическое списание экземпляра в одной транзакции</td>
+</tr>
+</tbody>
+</table>
+<h3 id="5-2">Аналитические выборки (5 запросов варианта 2) и месячный отчёт</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Вопрос из задания</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/reports/reader-books/?reader_id=&lt;id&gt;</code></td>
+<td>Какие книги закреплены за заданным читателем?</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/reports/overdue-readers/</code></td>
+<td>Кто из читателей взял книгу более месяца тому назад?</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/reports/rare-book-holders/</code></td>
+<td>За кем закреплены книги, число экземпляров которых в библиотеке ≤ 2?</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/reports/under-20/</code></td>
+<td>Сколько в библиотеке читателей младше 20 лет?</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/reports/education-stats/</code></td>
+<td>Процент читателей по образованию (начальное, среднее, высшее) и отдельно доля с учёной степенью</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/reports/monthly/?year=2026&amp;month=12</code></td>
+<td>Месячный отчёт: число книг и читателей на каждый день по каждому залу и итого, плюс число новых записей за месяц по залам</td>
+</tr>
+</tbody>
+</table>
+<h3 id="openapi">Автодокументация OpenAPI</h3>
+<ul>
+<li>Swagger UI: <code>/api/docs/</code></li>
+<li>ReDoc: <code>/api/redoc/</code></li>
+<li>Схема OpenAPI: <code>/api/schema/</code></li>
+</ul>
+<hr />
+<h2 id="3">3. Ключевые архитектурные решения</h2>
+<ol>
+<li><strong>Тонкие контроллеры и слой сервисов (<code>library/services.py</code>):</strong> все транзакционные операции (<code>@transaction.atomic</code>) и аналитические расчёты вынесены в <code>services.py</code>, а <code>views.py</code> отвечает только за HTTP, права доступа (<code>IsLibrarian</code>, <code>IsLibrarianOrReadOnly</code>) и сериализацию.</li>
+<li><strong>Атомарная фиксация утраты:</strong> при вызове <code>POST /api/loans/{id}/mark-lost/</code> в одной транзакции закрывается выдача с причиной <code>LOST</code> и создаётся движение списания (<code>StockMovement</code> с <code>to_hall=None</code>).</li>
+<li><strong>Готовность к ЛР4:</strong> подключён <code>django-cors-headers</code> и настроен список <code>CORS_ALLOWED_ORIGINS</code> для клиентского приложения на Vue 3.</li>
+<li><strong>Автотесты и сидинг:</strong> команда <code>python manage.py seed</code> заполняет БД воспроизводимым набором залов, книг, экземпляров, читателей и выдач (включая просроченные и редкие книги), а <code>library/tests.py</code> проверяет Djoser-авторизацию, права, все операции жизненного цикла, вложенные GET, 5 аналитических запросов и месячный отчёт.</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>

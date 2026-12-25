@@ -1,0 +1,1345 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../../lr3/practice/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Отчёт - Веб-программирование. Мурашов Никита. K3341</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#no4-vue-3-vuetify-3" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Мурашов Никита. K3341" class="md-header__button md-logo" aria-label="Веб-программирование. Мурашов Никита. K3341" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Мурашов Никита. K3341
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Отчёт
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Мурашов Никита. K3341" class="md-nav__button md-logo" aria-label="Веб-программирование. Мурашов Никита. K3341" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Веб-программирование. Мурашов Никита. K3341
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР1
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr1/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/practice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практики 2.1–2.3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР3
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr3/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr3/practice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 3.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР4
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР4
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Цель работы и стек технологий
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Цель работы и стек технологий">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Используемый стек
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Архитектура клиентской части
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Архитектура клиентской части">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#laboratory_work_4src" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Структура каталога laboratory_work_4/src
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-cors-43" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Настройка CORS на сервере (Практическая работа 4.3)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Реализованные интерфейсы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Реализованные интерфейсы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Подробное описание экранов
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Ключевые фрагменты кода
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Ключевые фрагменты кода">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#http-srcapiclientjs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HTTP-клиент и интерцептор авторизации (src/api/client.js)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#srcstoresauthjs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Хранилище аутентификации (src/stores/auth.js)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#srcrouterindexjs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Защита маршрутов (src/router/index.js)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Запуск и проверка работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Выводы
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Цель работы и стек технологий
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Цель работы и стек технологий">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Используемый стек
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Архитектура клиентской части
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Архитектура клиентской части">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#laboratory_work_4src" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Структура каталога laboratory_work_4/src
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-cors-43" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Настройка CORS на сервере (Практическая работа 4.3)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Реализованные интерфейсы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Реализованные интерфейсы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Подробное описание экранов
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Ключевые фрагменты кода
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Ключевые фрагменты кода">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#http-srcapiclientjs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HTTP-клиент и интерцептор авторизации (src/api/client.js)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#srcstoresauthjs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Хранилище аутентификации (src/stores/auth.js)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#srcrouterindexjs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Защита маршрутов (src/router/index.js)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Запуск и проверка работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Выводы
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="no4-vue-3-vuetify-3">Лабораторная работа №4. Клиентская часть ИС «Библиотека» (Vue 3 + Vuetify 3)</h1>
+<p><strong>Вариант 2 — Библиотека.</strong> Реализация одностраничного веб-приложения (SPA) на Vue 3 с интеграцией к REST API лабораторной работы №3.</p>
+<hr />
+<h2 id="1">1. Цель работы и стек технологий</h2>
+<p><strong>Цель работы:</strong> разработать клиентскую часть информационной системы «Библиотека» для взаимодействия с ранее реализованным серверным API (DRF + Djoser), обеспечив авторизацию по токену, ролевое разграничение интерфейса («Библиотекарь» / «Читатель»), CRUD-операции над сущностями предметной области, бизнес-операции жизненного цикла экземпляров, читателей и выдач, а также визуализацию аналитических выборок и месячного отчёта.</p>
+<h3 id="_1">Используемый стек</h3>
+<ul>
+<li><strong>Vue 3</strong> (Composition API, <code>&lt;script setup&gt;</code>) — реактивный фреймворк для построения интерфейсов.</li>
+<li><strong>Vite</strong> — сборщик и dev-сервер с поддержкой переменных окружения (<code>VITE_API_BASE_URL</code>).</li>
+<li><strong>Vuetify 3</strong> + <code>@mdi/font</code> — библиотека UI-компонентов в стиле Material Design с русской локализацией (<code>vuetify/locale</code>).</li>
+<li><strong>Vue Router 4</strong> — клиентская маршрутизация, ленивая загрузка представлений и глобальные навигационные хуки (<code>beforeEach</code>).</li>
+<li><strong>Pinia</strong> — централизованное управление состоянием аутентификации (<code>useAuthStore</code>) и глобальных уведомлений (<code>useNotifyStore</code>).</li>
+<li><strong>Axios</strong> — HTTP-клиент с перехватчиком для автоматической подстановки токена <code>Authorization: Token &lt;key&gt;</code> и унифицированной обработкой ошибок DRF.</li>
+<li><strong>CORS (<code>django-cors-headers</code>)</strong> — настройка междоменных запросов на серверной стороне ЛР3 (практическая работа 4.3).</li>
+</ul>
+<hr />
+<h2 id="2">2. Архитектура клиентской части</h2>
+<p>Клиентское приложение организовано по слоям с чётким разделением ответственности:</p>
+<pre class="mermaid"><code>flowchart LR
+    Views["views/\nСтраницы (10 экранов)"] --&gt; Stores["stores/\nPinia (auth, notify)"]
+    Views --&gt; ApiLib["api/library.js\nМетоды предметного API"]
+    Stores --&gt; ApiLib
+    ApiLib --&gt; ApiClient["api/client.js\nAxios + Token Interceptor"]
+    Router["router/index.js\nМаршруты и Guard"] --&gt; Stores
+    Router --&gt; Layouts["layouts/AppLayout.vue\nНавигация и AppBar"]
+    Layouts --&gt; Views
+    ApiClient --&gt;|"HTTP / JSON\nAuthorization: Token"| Backend["DRF + Djoser API\n(ЛР3 :8001)"]</code></pre>
+<h3 id="laboratory_work_4src">Структура каталога <code>laboratory_work_4/src</code></h3>
+<ul>
+<li><code>api/client.js</code> — экземпляр Axios (<code>baseURL</code> из <code>VITE_API_BASE_URL</code>), request-интерцептор для добавления заголовка <code>Authorization: Token &lt;token&gt;</code> и утилита <code>extractErrorMessage(err)</code> для форматирования ошибок валидации DRF на русском языке.</li>
+<li><code>api/library.js</code> — именованные функции-обёртки над всеми эндпоинтами Djoser и REST API ЛР3 (аутентификация, залы, книги, экземпляры, движения, читатели, выдачи, отчёты).</li>
+<li><code>stores/auth.js</code> — Pinia-хранилище <code>useAuthStore</code>: хранение токена в <code>localStorage</code>, загрузка профиля <code>GET /auth/users/me/</code>, вычисляемые свойства <code>isAuthenticated</code>, <code>isLibrarian</code>, <code>fullName</code>, а также действия <code>init</code>, <code>login</code>, <code>register</code>, <code>fetchMe</code>, <code>updateProfile</code>, <code>changePassword</code>, <code>logout</code>.</li>
+<li><code>stores/notify.js</code> — Pinia-хранилище <code>useNotifyStore</code> для глобальных всплывающих уведомлений (<code>v-snackbar</code>) об успешных операциях и ошибках API.</li>
+<li><code>router/index.js</code> — конфигурация маршрутов с метаданными (<code>requiresAuth</code>, <code>guestOnly</code>, <code>librarianOnly</code>) и глобальным navigation guard.</li>
+<li><code>plugins/vuetify.js</code> — инициализация Vuetify 3, подключение иконок MDI, русской локали и академической цветовой палитры (<code>primary: '#1E3A5F'</code>, <code>secondary: '#4A6FA5'</code>, <code>accent: '#B7791F'</code>).</li>
+<li><code>layouts/AppLayout.vue</code> — адаптивный каркас приложения с боковым меню (<code>v-navigation-drawer</code>), верхней панелью (<code>v-app-bar</code>) с отображением ФИО, роли пользователя и кнопкой выхода.</li>
+<li><code>views/</code> — 10 компонентов страниц, реализующих 8 функциональных интерфейсов системы.</li>
+<li><code>src/README.md</code> — краткое описание модульной структуры клиентской части.</li>
+</ul>
+<hr />
+<h2 id="3-cors-43">3. Настройка CORS на сервере (Практическая работа 4.3)</h2>
+<p>Поскольку клиентское приложение запускается на <code>http://localhost:5173</code>, а серверное API — на <code>http://127.0.0.1:8001</code>, в проекте ЛР3 (<code>laboratory_work_3/library_project/settings.py</code>) подключён пакет <code>django-cors-headers</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="n">INSTALLED_APPS</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="c1"># ...</span>
+    <span class="s2">"corsheaders"</span><span class="p">,</span>
+    <span class="s2">"rest_framework"</span><span class="p">,</span>
+    <span class="s2">"rest_framework.authtoken"</span><span class="p">,</span>
+    <span class="s2">"djoser"</span><span class="p">,</span>
+    <span class="c1"># ...</span>
+<span class="p">]</span>
+
+<span class="n">MIDDLEWARE</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"django.middleware.security.SecurityMiddleware"</span><span class="p">,</span>
+    <span class="s2">"corsheaders.middleware.CorsMiddleware"</span><span class="p">,</span>
+    <span class="s2">"django.contrib.sessions.middleware.SessionMiddleware"</span><span class="p">,</span>
+    <span class="s2">"django.middleware.common.CommonMiddleware"</span><span class="p">,</span>
+    <span class="c1"># ...</span>
+<span class="p">]</span>
+
+<span class="n">CORS_ALLOWED_ORIGINS</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="n">origin</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+    <span class="k">for</span> <span class="n">origin</span> <span class="ow">in</span> <span class="n">env</span><span class="p">(</span><span class="s2">"CORS_ALLOWED_ORIGINS"</span><span class="p">,</span> <span class="s2">"http://localhost:5173,http://127.0.0.1:5173"</span><span class="p">)</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">","</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">origin</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+<span class="p">]</span>
+</code></pre></div>
+<p>Middleware <code>CorsMiddleware</code> размещён в верхней части списка <code>MIDDLEWARE</code> (до <code>CommonMiddleware</code>), что обеспечивает корректную обработку preflight-запросов <code>OPTIONS</code> и возврат заголовка <code>Access-Control-Allow-Origin</code> для Vite dev-сервера.</p>
+<hr />
+<h2 id="4">4. Реализованные интерфейсы</h2>
+<table>
+<thead>
+<tr>
+<th>№</th>
+<th>Интерфейс</th>
+<th>Маршруты</th>
+<th>Компоненты (<code>src/views/</code>)</th>
+<th>Доступ</th>
+<th>Используемые эндпоинты ЛР3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Авторизация</strong></td>
+<td><code>/login</code></td>
+<td><code>LoginView.vue</code></td>
+<td>Гости</td>
+<td><code>POST /auth/token/login/</code>, <code>GET /auth/users/me/</code></td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Регистрация</strong></td>
+<td><code>/register</code></td>
+<td><code>RegisterView.vue</code></td>
+<td>Гости</td>
+<td><code>POST /auth/users/</code>, <code>POST /auth/token/login/</code>, <code>GET /auth/users/me/</code></td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Личный кабинет</strong></td>
+<td><code>/profile</code></td>
+<td><code>ProfileView.vue</code></td>
+<td>Все авторизованные</td>
+<td><code>GET / PATCH /auth/users/me/</code>, <code>POST /auth/users/set_password/</code>, <code>GET /api/reports/reader-books/</code></td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Книги и экземпляры</strong></td>
+<td><code>/books</code>, <code>/books/:id</code></td>
+<td><code>BooksView.vue</code>, <code>BookDetailView.vue</code></td>
+<td>Просмотр — все; CRUD и операции с фондом — библиотекарь</td>
+<td><code>GET/POST/PATCH/DELETE /api/books/</code>, <code>GET /api/books/{id}/halls/</code>, <code>GET /api/copies/</code>, <code>POST /api/copies/receive/</code>, <code>POST /api/copies/{id}/transfer/</code>, <code>POST /api/copies/{id}/write-off/</code>, <code>GET /api/movements/</code></td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Читальные залы</strong></td>
+<td><code>/halls</code>, <code>/halls/:id</code></td>
+<td><code>HallsView.vue</code>, <code>HallDetailView.vue</code></td>
+<td>Просмотр — все; CRUD — библиотекарь</td>
+<td><code>GET/POST/PATCH/DELETE /api/halls/</code>, <code>GET /api/halls/{id}/readers/</code>, <code>GET /api/copies/</code></td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Читатели</strong></td>
+<td><code>/readers</code></td>
+<td><code>ReadersView.vue</code></td>
+<td>Только библиотекарь</td>
+<td><code>GET /api/readers/</code>, <code>PATCH /api/readers/{id}/</code>, <code>POST /api/readers/enroll/</code>, <code>POST /api/readers/{id}/renew/</code>, <code>POST /api/readers/{id}/transfer-hall/</code>, <code>POST /api/readers/{id}/exclude/</code>, <code>POST /api/readers/exclude-overdue/</code></td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Выдача и возврат книг</strong></td>
+<td><code>/loans</code></td>
+<td><code>LoansView.vue</code></td>
+<td>Читатель — только свои выдачи; библиотекарь — все операции</td>
+<td><code>GET /api/loans/</code>, <code>POST /api/loans/issue/</code>, <code>POST /api/loans/{id}/return/</code>, <code>POST /api/loans/{id}/mark-lost/</code></td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Отчёты и выборки</strong></td>
+<td><code>/reports</code></td>
+<td><code>ReportsView.vue</code></td>
+<td>Только библиотекарь</td>
+<td><code>GET /api/reports/reader-books/</code>, <code>overdue-readers/</code>, <code>rare-book-holders/</code>, <code>under-20/</code>, <code>education-stats/</code>, <code>monthly/</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="_2">Подробное описание экранов</h3>
+<ol>
+<li><strong>Авторизация (<code>/login</code>):</strong> форма входа по логину и паролю с клиентской валидацией, подсказкой с тестовыми учётными записями (<code>librarian / lib12345</code> и <code>ivanov / reader123</code>) и переходом на регистрацию. После получения токена загружается профиль пользователя и выполняется переход на <code>/books</code>.</li>
+<li><strong>Регистрация (<code>/register</code>):</strong> форма создания нового пользователя (<code>username</code>, <code>password</code> с проверкой совпадения, <code>last_name</code>, <code>first_name</code>, <code>middle_name</code>, <code>email</code>, <code>phone</code>). После успешной регистрации выполняется автоматический вход и редирект в личный кабинет (<code>/profile</code>).</li>
+<li><strong>Личный кабинет (<code>/profile</code>):</strong></li>
+<li>редактирование учётных данных (<code>first_name</code>, <code>last_name</code>, <code>middle_name</code>, <code>email</code>, <code>phone</code>) через <code>PATCH /auth/users/me/</code>;</li>
+<li>смена пароля (<code>current_password</code>, <code>new_password</code>, подтверждение) через <code>POST /auth/users/set_password/</code>;</li>
+<li>при наличии привязанного читательского билета (<code>user.reader_card</code>) отображаются его реквизиты (номер билета, текущий зал, статус, образование, учёная степень) и актуальный список книг на руках (<code>GET /api/reports/reader-books/</code>).</li>
+<li><strong>Книги и экземпляры (<code>/books</code>, <code>/books/:id</code>):</strong></li>
+<li>каталог с поиском (<code>search</code>), фильтрацией по разделу (<code>section</code>) и году издания (<code>year</code>), сортировкой (<code>ordering</code>) и таблицей изданий; библиотекарь может создавать, редактировать (включая смену шифра) и удалять книги;</li>
+<li>карточка книги отображает библиографические данные, распределение экземпляров по читальным залам (<code>GET /api/books/{id}/halls/</code>) и таблицу физических экземпляров со статусами (<code>В зале</code> / <code>На руках</code> / <code>Списан</code>); библиотекарю доступны приём нового экземпляра в зал, перевод между залами, списание и просмотр журнала движений экземпляра (<code>GET /api/movements/</code>).</li>
+<li><strong>Читальные залы (<code>/halls</code>, <code>/halls/:id</code>):</strong></li>
+<li>список читальных залов с поиском, индикатором заполненности мест (<code>current_readers_count / capacity</code>), количеством экземпляров фонда и CRUD-операциями для библиотекаря;</li>
+<li>карточка зала содержит вкладки «Закреплённые читатели» (<code>GET /api/halls/{id}/readers/</code>) и «Экземпляры в зале» с переходами на карточки книг.</li>
+<li><strong>Читатели (<code>/readers</code>, только библиотекарь):</strong></li>
+<li>реестр читательских билетов с поиском и фильтрами по образованию, наличию учёной степени и статусу активности;</li>
+<li>запись нового читателя (<code>POST /api/readers/enroll/</code>), редактирование анкетных данных (<code>PATCH /api/readers/{id}/</code>), перерегистрация с опциональной сменой номера билета (<code>renew</code>), перевод в другой читальный зал (<code>transfer-hall</code>), индивидуальное исключение (<code>exclude</code>), массовое исключение не перерегистрированных более года (<code>exclude-overdue</code>), а также просмотр истории регистраций (<code>memberships</code>) и закреплений за залами (<code>hall_assignments</code>).</li>
+<li><strong>Выдача и возврат книг (<code>/loans</code>):</strong></li>
+<li>для читателя отображается раздел «Мои выдачи» в режиме просмотра с фильтрацией по статусу;</li>
+<li>для библиотекаря — полный журнал выдач с фильтрами (Все / Открытые / Просроченные &gt; 1 мес. / Возвращены / Утрачены), поиском, диалогом выдачи книги (<code>issueLoan</code> с выбором активного читателя и доступного экземпляра) и действиями по открытым выдачам: возврат (<code>returnLoan</code>) и атомарная фиксация утраты со списанием экземпляра (<code>markLoanLost</code>).</li>
+<li><strong>Отчёты и выборки (<code>/reports</code>, только библиотекарь):</strong></li>
+<li>6 вкладок, полностью покрывающих требования варианта 2:<ol>
+<li><em>Книги у читателя</em> — выбор читателя и таблица закреплённых за ним книг;</li>
+<li><em>Должники (&gt; 1 мес.)</em> — список просроченных выдач;</li>
+<li><em>Редкие книги (≤ 2 экз.)</em> — держатели изданий, число экземпляров которых в библиотеке не превышает двух;</li>
+<li><em>Читатели младше 20 лет</em> — счётчик на текущую дату и список читателей;</li>
+<li><em>Образование и учёная степень</em> — визуальное распределение процентов по уровням образования и доле читателей с учёной степенью (<code>v-progress-linear</code>);</li>
+<li><em>Месячный отчёт</em> — выбор года и месяца, сводка новых записей по залам и ежедневная таблица числа книг и читателей по каждому залу и итого.</li>
+</ol>
+</li>
+</ol>
+<hr />
+<h2 id="5">5. Ключевые фрагменты кода</h2>
+<h3 id="http-srcapiclientjs">HTTP-клиент и интерцептор авторизации (<code>src/api/client.js</code>)</h3>
+<div class="highlight"><pre><span></span><code><span class="k">import</span><span class="w"> </span><span class="nx">axios</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'axios'</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">api</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">axios</span><span class="p">.</span><span class="nx">create</span><span class="p">({</span>
+<span class="w">  </span><span class="nx">baseURL</span><span class="o">:</span><span class="w"> </span><span class="k">import</span><span class="p">.</span><span class="nx">meta</span><span class="p">.</span><span class="nx">env</span><span class="p">.</span><span class="nx">VITE_API_BASE_URL</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="s1">'http://127.0.0.1:8001'</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">headers</span><span class="o">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="s1">'Content-Type'</span><span class="o">:</span><span class="w"> </span><span class="s1">'application/json'</span><span class="p">,</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="nx">timeout</span><span class="o">:</span><span class="w"> </span><span class="mf">15000</span><span class="p">,</span>
+<span class="p">})</span>
+
+<span class="nx">api</span><span class="p">.</span><span class="nx">interceptors</span><span class="p">.</span><span class="nx">request</span><span class="p">.</span><span class="nx">use</span><span class="p">(</span>
+<span class="w">  </span><span class="p">(</span><span class="nx">config</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">token</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">localStorage</span><span class="p">.</span><span class="nx">getItem</span><span class="p">(</span><span class="s1">'auth_token'</span><span class="p">)</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">token</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nx">config</span><span class="p">.</span><span class="nx">headers</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">config</span><span class="p">.</span><span class="nx">headers</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="p">{}</span>
+<span class="w">      </span><span class="nx">config</span><span class="p">.</span><span class="nx">headers</span><span class="p">.</span><span class="nx">Authorization</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="sb">`Token </span><span class="si">${</span><span class="nx">token</span><span class="si">}</span><span class="sb">`</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="nx">config</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="p">(</span><span class="nx">error</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nb">Promise</span><span class="p">.</span><span class="nx">reject</span><span class="p">(</span><span class="nx">error</span><span class="p">),</span>
+<span class="p">)</span>
+</code></pre></div>
+<h3 id="srcstoresauthjs">Хранилище аутентификации (<code>src/stores/auth.js</code>)</h3>
+<div class="highlight"><pre><span></span><code><span class="k">export</span><span class="w"> </span><span class="kd">const</span><span class="w"> </span><span class="nx">useAuthStore</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">defineStore</span><span class="p">(</span><span class="s1">'auth'</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">state</span><span class="o">:</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">({</span>
+<span class="w">    </span><span class="nx">token</span><span class="o">:</span><span class="w"> </span><span class="nx">localStorage</span><span class="p">.</span><span class="nx">getItem</span><span class="p">(</span><span class="s1">'auth_token'</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span>
+<span class="w">    </span><span class="nx">user</span><span class="o">:</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span>
+<span class="w">    </span><span class="nx">loading</span><span class="o">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
+<span class="w">    </span><span class="nx">initialized</span><span class="o">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span>
+<span class="w">  </span><span class="p">}),</span>
+<span class="w">  </span><span class="nx">getters</span><span class="o">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nx">isAuthenticated</span><span class="o">:</span><span class="w"> </span><span class="p">(</span><span class="nx">state</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nb">Boolean</span><span class="p">(</span><span class="nx">state</span><span class="p">.</span><span class="nx">token</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nx">state</span><span class="p">.</span><span class="nx">user</span><span class="p">),</span>
+<span class="w">    </span><span class="nx">isLibrarian</span><span class="o">:</span><span class="w"> </span><span class="p">(</span><span class="nx">state</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nb">Boolean</span><span class="p">(</span><span class="nx">state</span><span class="p">.</span><span class="nx">user</span><span class="o">?</span><span class="p">.</span><span class="nx">is_librarian</span><span class="p">),</span>
+<span class="w">    </span><span class="nx">fullName</span><span class="o">:</span><span class="w"> </span><span class="p">(</span><span class="nx">state</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="cm">/* ФИО или username */</span><span class="w"> </span><span class="p">},</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="c1">// actions: init(), login(), register(), fetchMe(), updateProfile(), changePassword(), logout()</span>
+<span class="p">})</span>
+</code></pre></div>
+<h3 id="srcrouterindexjs">Защита маршрутов (<code>src/router/index.js</code>)</h3>
+<div class="highlight"><pre><span></span><code><span class="nx">router</span><span class="p">.</span><span class="nx">beforeEach</span><span class="p">(</span><span class="k">async</span><span class="w"> </span><span class="p">(</span><span class="nx">to</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">auth</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">useAuthStore</span><span class="p">()</span>
+
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="nx">auth</span><span class="p">.</span><span class="nx">initialized</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">await</span><span class="w"> </span><span class="nx">auth</span><span class="p">.</span><span class="nx">init</span><span class="p">()</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">requiresAuth</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">to</span><span class="p">.</span><span class="nx">matched</span><span class="p">.</span><span class="nx">some</span><span class="p">((</span><span class="nx">record</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">record</span><span class="p">.</span><span class="nx">meta</span><span class="p">.</span><span class="nx">requiresAuth</span><span class="p">)</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">guestOnly</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">to</span><span class="p">.</span><span class="nx">matched</span><span class="p">.</span><span class="nx">some</span><span class="p">((</span><span class="nx">record</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">record</span><span class="p">.</span><span class="nx">meta</span><span class="p">.</span><span class="nx">guestOnly</span><span class="p">)</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">librarianOnly</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">to</span><span class="p">.</span><span class="nx">matched</span><span class="p">.</span><span class="nx">some</span><span class="p">((</span><span class="nx">record</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">record</span><span class="p">.</span><span class="nx">meta</span><span class="p">.</span><span class="nx">librarianOnly</span><span class="p">)</span>
+
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">requiresAuth</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="o">!</span><span class="nx">auth</span><span class="p">.</span><span class="nx">isAuthenticated</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s1">'login'</span><span class="p">,</span><span class="w"> </span><span class="nx">query</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">redirect</span><span class="o">:</span><span class="w"> </span><span class="nx">to</span><span class="p">.</span><span class="nx">fullPath</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">guestOnly</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="nx">auth</span><span class="p">.</span><span class="nx">isAuthenticated</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s1">'books'</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">librarianOnly</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="o">!</span><span class="nx">auth</span><span class="p">.</span><span class="nx">isLibrarian</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s1">'books'</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">}</span>
+
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="kc">true</span>
+<span class="p">})</span>
+</code></pre></div>
+<hr />
+<h2 id="6">6. Запуск и проверка работы</h2>
+<ol>
+<li>Запустить сервер ЛР3 на порту <code>8001</code> (с PostgreSQL через <code>docker compose up -d</code> или в автономном режиме <code>USE_SQLITE=1</code>), выполнить <code>migrate</code> и <code>seed</code>.</li>
+<li>В каталоге <code>students/K3341/Murashov_Nikita/laboratory_work_4</code> выполнить:
+   <div class="highlight"><pre><span></span><code><span class="nb">copy </span><span class="p">.</span><span class="n">env</span><span class="p">.</span><span class="n">example</span> <span class="p">.</span><span class="n">env</span>
+<span class="n">npm</span> <span class="n">install</span>
+<span class="n">npm</span> <span class="n">run</span> <span class="n">dev</span>
+</code></pre></div></li>
+<li>Открыть <code>http://localhost:5173</code> и проверить оба сценария:</li>
+<li>вход под библиотекарем (<code>librarian / lib12345</code>) — доступны все разделы, CRUD и 6 отчётов;</li>
+<li>вход под читателем (<code>ivanov / reader123</code>) — разделы <code>/readers</code> и <code>/reports</code> скрыты и защищены router guard, в <code>/loans</code> и <code>/profile</code> отображаются только собственные данные читателя.</li>
+<li>Для проверки production-сборки выполнить <code>npm run build</code>.</li>
+</ol>
+<hr />
+<h2 id="_3">Выводы</h2>
+<p>В ходе лабораторной работы №4 разработана полноценная клиентская часть ИС «Библиотека» на базе Vue 3, Vite, Vuetify 3, Pinia, Vue Router 4 и Axios, интегрированная с REST API лабораторной работы №3 по протоколу HTTP с поддержкой CORS и токенной аутентификации Djoser. Реализованы все 8 интерфейсов с учётом ролевой модели доступа, интерактивной валидацией форм, обратной связью через глобальные уведомления и полной поддержкой бизнес-операций и аналитических отчётов варианта 2.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
